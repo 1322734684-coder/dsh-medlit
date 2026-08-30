@@ -1,0 +1,42 @@
+{
+  "name": "dsh-medlit",
+  "version": "0.1.0",
+  "description": "Medical literature search for DeepSeek Harness. Registers medical_literature_search and pubmed_fetch tools that retrieve PubMed via NCBI E-utilities (structured JSON, optionally through a proxy), plus deep links and site web-search for CNKI/Wanfang/Ovid/Cochrane/Embase/Web of Science/Scopus/SinoMed.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    }
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1",
+    "@deepseek-ai/dsh-tools": "*"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "medical",
+    "literature",
+    "pubmed",
+    "eutilities",
+    "cnki",
+    "wanfang",
+    "ovid",
+    "embase",
+    "scopus",
+    "web-of-science",
+    "brain-age"
+  ],
+  "license": "MIT"
+}

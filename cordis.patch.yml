@@ -1,0 +1,16 @@
+# dsh-medlit bundle patch: mounts the plugin into a dsh profile composition.
+# The plugin registers medical_literature_search and pubmed_fetch tools into the
+# shared `tools` registry.
+#
+# Install: dsh plugin --profile <name> add dsh-medlit
+#
+# Configure per-deployment (NOT committed; keep your apiKey/proxy private):
+#   - insert:
+#       - id: medlit
+#         name: dsh-medlit
+#         config:
+#           apiKey: <your NCBI E-utilities API key>
+#           proxy: http://<proxy-host>:<port>   # only if your network SNI-blocks NCBI
+- insert:
+    - id: medlit
+      name: dsh-medlit

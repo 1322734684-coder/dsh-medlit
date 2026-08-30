@@ -1,0 +1,14 @@
+# Dependencies & build
+node_modules/
+dist/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Never commit secrets / personal harness data
+.credentials.yaml
+settings.yaml
