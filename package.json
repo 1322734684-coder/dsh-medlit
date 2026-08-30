@@ -38,5 +38,13 @@
     "web-of-science",
     "brain-age"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/1322734684-coder/dsh-medlit.git"
+  },
+  "homepage": "https://github.com/1322734684-coder/dsh-medlit#readme",
+  "bugs": {
+    "url": "https://github.com/1322734684-coder/dsh-medlit/issues"
+  }
 }
